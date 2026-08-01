@@ -1,96 +1,181 @@
-# TEKSAN Ölçüm Sistemleri
+<div align="center">
 
-Bu proje, su sayaçlarının takibini, sayaç verilerinin kaydını, güncellenmesini, silinmesini ve PDF raporlama ile grafik gösterimini sağlayan bir masaüstü uygulamasıdır.
+# 💧 TEKSAN Ölçüm Sistemleri
 
-## Özellikler
+### Su Sayaç Takip Sistemi
 
-- Sayaç ekleme, güncelleme ve silme
-- Sayaçlara ait okuma değerlerini ekleme ve listeleme
-- Seçilen sayaç için PDF raporu oluşturma
-- Sayaç okuma verilerini grafik şeklinde gösterme
-- MySQL veritabanı bağlantısı üzerinden veri yönetimi
+Python ve MySQL kullanılarak geliştirilmiş, su sayaçlarının yönetimini kolaylaştıran masaüstü uygulaması.
 
-## Dosya Yapısı
+![Python](https://img.shields.io/badge/Python-3.8+-blue?logo=python)
+![MySQL](https://img.shields.io/badge/MySQL-8.0-orange?logo=mysql)
+![Tkinter](https://img.shields.io/badge/GUI-Tkinter-green)
+![License](https://img.shields.io/badge/License-Educational-lightgrey)
 
-- `Main.py` : Uygulamayı başlatan ana giriş noktası
-- `gui.py` : Tkinter tabanlı kullanıcı arayüzü
-- `baglanti_kur.py` : MySQL bağlantı ayarları
-- `sayac_ekle.py` : Sayaç ekleme işlemi
-- `sayac_guncelle.py` : Sayaç güncelleme işlemi
-- `sayac_sil.py` : Sayaç silme işlemi
-- `sayac_listele.py` : Sayaç listesini ekrana getirme
-- `sayac_okuma.py` : Sayaç okuma değerlerini ekleme ve listeleme
-- `sayac_rapor.py` : PDF raporu oluşturma
-- `su_sayac_sistemi.sql` : Veritabanı şeması veya veritabanı yedek dosyası
-
-## Gereksinimler
-
-- Python 3.8+ veya daha yeni bir sürüm
-- MySQL Server
-- Aşağıdaki Python paketleri:
-  - `mysql-connector-python`
-  - `matplotlib`
-  - `fpdf2`
-
-## Kurulum
-
-1. Proje klasörüne gidin:
-
-```bash
-cd "c:\Su Sayaç Takip Sistemi"
-```
-
-2. Sanal ortam oluşturun ve etkinleştirin:
-
-```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-```
-
-3. Gerekli paketleri yükleyin:
-
-```powershell
-pip install mysql-connector-python matplotlib fpdf2
-```
-
-4. MySQL veritabanını hazırlayın:
-
-- `su_sayac_sistemi` adında bir veritabanı oluşturun.
-- `su_sayac_sistemi.sql` içindeki tablo tanımlarını kullanarak veritabanını oluşturun.
-
-5. `baglanti_kur.py` içindeki veritabanı ayarlarını kendi MySQL bilgilerinize göre güncelleyin.
-
-## Çalıştırma
-
-```powershell
-python Main.py
-```
-
-## Git Kullanımı
-
-Projeyi Git ile takip etmek isterseniz:
-
-```bash
-git init
-git add .
-git commit -m "İlk commit"
-```
-
-> Not: `.gitignore` dosyası içinde `.venv/`, `__pycache__/` ve `*.pdf` gibi proje dışı veya geçici dosyalar listelenmiştir. Bu sayede sanal ortam ve geçici dosyalar Git deposuna eklenmez.
-
-## Veritabanı Tabloları
-
-Uygulamanın çalışması için en azından aşağıdaki tabloların tanımlı olması gerekir:
-
-- `sayaclar`
-- `okumalar`
-
-## Notlar
-
-- `sayac_rapor.py` PDF raporu oluşturmak için Windows üzerindeki `arial.ttf` veya `calibri.ttf` font dosyasını bekler.
-- `baglanti_kur.py` içindeki parolayı kendi ortamınıza göre değiştirin.
-- Eğer PDF raporu veya grafik kısmı çalışmazsa gerekli paketlerin yüklü olduğundan emin olun.
+</div>
 
 ---
 
-Bu proje, su sayaçlarının takibini kolaylaştırmak için hazırlanmış bir masaüstü uygulamasıdır. README dosyasını GitHub üzerinde açtığınızda hem HTML uyumlu hem de okunabilir bir biçimde görüntülenecektir.
+# 📌 Proje Hakkında
+
+Bu proje, su sayaçlarının kayıt altına alınması, sayaç bilgilerinin güncellenmesi, sayaç okuma değerlerinin saklanması, PDF raporlarının oluşturulması ve grafiklerle analiz edilmesini sağlayan **Python tabanlı masaüstü uygulamasıdır.**
+
+Veriler **MySQL** veritabanında saklanmaktadır ve kullanıcı dostu **Tkinter** arayüzü üzerinden yönetilmektedir.
+
+---
+
+# 🚀 Özellikler
+
+✔️ Yeni sayaç ekleme
+
+✔️ Sayaç bilgilerini güncelleme
+
+✔️ Sayaç silme
+
+✔️ Sayaçları listeleme
+
+✔️ Sayaç okuma değerlerini kaydetme
+
+✔️ Okuma geçmişini görüntüleme
+
+✔️ PDF raporu oluşturma
+
+✔️ Grafik ile tüketim analizi
+
+✔️ MySQL veritabanı desteği
+
+---
+
+# 🛠 Kullanılan Teknolojiler
+
+| Teknoloji | Açıklama |
+|-----------|----------|
+| Python | Uygulama geliştirme |
+| Tkinter | Masaüstü arayüzü |
+| MySQL | Veritabanı |
+| mysql-connector-python | MySQL bağlantısı |
+| Matplotlib | Grafik oluşturma |
+| FPDF2 | PDF rapor oluşturma |
+
+---
+
+# 📁 Proje Yapısı
+
+```text
+TEKSAN-Olcum-Sistemleri
+│
+├── Main.py
+├── gui.py
+├── baglanti_kur.py
+├── sayac_ekle.py
+├── sayac_guncelle.py
+├── sayac_sil.py
+├── sayac_listele.py
+├── sayac_okuma.py
+├── sayac_rapor.py
+├── su_sayac_sistemi.sql
+└── .gitignore
+```
+
+---
+
+## 2️⃣ Sanal ortam oluşturun
+
+### Windows
+
+```bash
+python -m venv .venv
+```
+
+Aktifleştirin
+
+```bash
+.venv\Scripts\activate
+```
+
+---
+
+## 3️⃣ Gerekli kütüphaneleri yükleyin
+
+```bash
+pip install mysql-connector-python matplotlib fpdf2
+```
+
+## 4️⃣ MySQL Veritabanını Oluşturun
+
+MySQL'de aşağıdaki veritabanını oluşturun.
+
+```sql
+CREATE DATABASE su_sayac_sistemi;
+```
+
+Ardından
+
+```text
+su_sayac_sistemi.sql
+```
+
+dosyasını içe aktarın.
+
+---
+
+## 5️⃣ Veritabanı bağlantısını düzenleyin
+
+`baglanti_kur.py`
+
+```python
+host="localhost"
+user="root"
+password="YOUR_PASSWORD"
+database="su_sayac_sistemi"
+```
+
+> **Not:** Güvenlik nedeniyle GitHub üzerinde gerçek MySQL şifrenizi paylaşmayın.
+
+---
+
+# ▶️ Uygulamayı Çalıştırma
+
+```bash
+python Main.py
+```
+
+---
+
+# 📊 Uygulama Özellikleri
+
+| İşlem | Destek |
+|--------|:------:|
+| Sayaç Ekleme | ✅ |
+| Sayaç Güncelleme | ✅ |
+| Sayaç Silme | ✅ |
+| Sayaç Listeleme | ✅ |
+| Okuma Kaydetme | ✅ |
+| Grafik Gösterimi | ✅ |
+| PDF Rapor | ✅ |
+| MySQL Bağlantısı | ✅ |
+
+---
+
+# 📦 Kullanılan Paketler
+
+```text
+mysql-connector-python
+matplotlib
+fpdf2
+```
+
+---
+
+# 📌 Notlar
+
+- MySQL Server kurulu olmalıdır.
+- `su_sayac_sistemi.sql` dosyası veritabanına aktarılmalıdır.
+- PDF oluşturabilmek için sistemde uygun bir yazı tipi bulunmalıdır.
+- Veritabanı bağlantı bilgileri kendi bilgisayarınıza göre düzenlenmelidir.
+
+---
+
+
+### ⭐ Eğer projeyi beğendiyseniz yıldız vermeyi unutmayın.
+
+</div>
