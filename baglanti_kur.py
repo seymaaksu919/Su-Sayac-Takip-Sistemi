@@ -4,7 +4,7 @@ def baglanti_kur():
     return mysql.connector.connect(
         host="localhost",
         user="root",
-        password="Seyma123!",
+        password="Password",
         database="su_sayac_sistemi"
     )
 
