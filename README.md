@@ -175,7 +175,4 @@ fpdf2
 
 ---
 
-
-### ⭐ Eğer projeyi beğendiyseniz yıldız vermeyi unutmayın.
-
 </div>
