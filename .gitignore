@@ -1,0 +1,29 @@
+# Python sanal ortamlar
+.venv/
+.venv-1/
+venv/
+env/
+
+# Python derleme ve cache dosyaları
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Ortam değişkenleri ve gizli bilgiler
+.env
+.env.*
+
+# Veritabanı ve geçici dosyalar
+*.sqlite
+*.db
+*.log
+
+# IDE / sistem dosyaları
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Üretim/ara dosyalar (isterseniz kaldırabilirsiniz)
+*.pdf
